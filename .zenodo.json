@@ -1,0 +1,38 @@
+{
+  "title": "Root-Aware, Source-Diverse Retrieval of Classical Tafsir: Code and Benchmark",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "description": "Code, bilingual benchmark (300 queries: 150 Arabic, 150 English), and evaluation materials for the paper 'Root-Aware, Source-Diverse Retrieval of Classical Tafsir: A Generation-Free Pipeline for Verbatim, Multi-Source Qur'anic Question Answering'. The pipeline performs generation-free, verbatim retrieval of classical tafsir passages across multiple scholars, combining triliteral-root morphological grounding, per-scholar hybrid lexical-semantic retrieval, and a scholar-identity-aware diversity re-ranker, evaluated against a constructed pool and an independent cross-encoder judge. Code is released under MIT; data under CC BY 4.0. Source tafsir texts are derived from the open-source Tafsir API (https://github.com/spa5k/tafsir_api).",
+  "keywords": [
+    "information retrieval",
+    "Qur'anic question answering",
+    "classical tafsir",
+    "Arabic NLP",
+    "hybrid retrieval",
+    "dense retrieval",
+    "BM25",
+    "diversity re-ranking",
+    "cross-encoder evaluation",
+    "cross-lingual retrieval"
+  ],
+  "creators": [
+    {
+      "name": "Hadjadji, Imene",
+      "affiliation": "Department of Computer Science, LIMOSE Laboratory, University of M'Hamed Bougara, Boumerdes, Algeria"
+    },
+    {
+      "name": "Guerbai, Yasmine",
+      "affiliation": "National Higher School of Autonomous Systems Technology, LSATEA Laboratory, Algiers, Algeria"
+    },
+    {
+      "name": "Refas, Souad",
+      "affiliation": "Department of Computer Science, University of M'Hamed Bougara, Boumerdes, Algeria"
+    },
+    {
+      "name": "Almutiq, Mutiq",
+      "affiliation": "Department of Management Information Systems and Production Management, College of Business and Economics, Qassim University, Buraidah, Saudi Arabia"
+    }
+  ]
+}

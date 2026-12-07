@@ -1,0 +1,23 @@
+# Core
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+
+# Retrieval / models
+torch>=2.0
+sentence-transformers>=2.2
+faiss-cpu>=1.7            # use faiss-gpu if a CUDA build is preferred
+rank-bm25>=0.2.2
+
+# Arabic NLP
+camel-tools>=1.5         # run `camel_data -i all` once to fetch its models
+nltk>=3.8
+
+# Utilities
+requests>=2.28
+matplotlib>=3.6
+tabulate>=0.9
+
+# Python 3.9+ recommended. Standard-library modules used by the code
+# (os, re, json, pickle, random, time, io, zipfile, collections, concurrent,
+# warnings) need no installation.

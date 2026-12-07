@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite both the paper and this deposit."
+title: "Root-Aware, Source-Diverse Retrieval of Classical Tafsir: Code and Benchmark"
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: Hadjadji
+    given-names: Imene
+    affiliation: "Department of Computer Science, LIMOSE Laboratory, University of M'Hamed Bougara, Boumerdes, Algeria"
+  - family-names: Guerbai
+    given-names: Yasmine
+    affiliation: "National Higher School of Autonomous Systems Technology, LSATEA Laboratory, Algiers, Algeria"
+  - family-names: Refas
+    given-names: Souad
+    affiliation: "Department of Computer Science, University of M'Hamed Bougara, Boumerdes, Algeria"
+  - family-names: Almutiq
+    given-names: Mutiq
+    affiliation: "Department of Management Information Systems and Production Management, College of Business and Economics, Qassim University, Buraidah, Saudi Arabia"
+keywords:
+  - information retrieval
+  - Qur'anic question answering
+  - classical tafsir
+  - Arabic NLP
+  - hybrid retrieval
+  - diversity re-ranking
+preferred-citation:
+  type: article
+  title: "Root-Aware, Source-Diverse Retrieval of Classical Tafsir: A Generation-Free Pipeline for Verbatim, Multi-Source Qur'anic Question Answering"
+  journal: "Connection Science"
+  year: 2026
+  authors:
+    - family-names: Hadjadji
+      given-names: Imene
+    - family-names: Guerbai
+      given-names: Yasmine
+    - family-names: Refas
+      given-names: Souad
+    - family-names: Almutiq
+      given-names: Mutiq
